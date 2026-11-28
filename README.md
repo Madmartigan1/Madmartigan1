@@ -30,4 +30,4 @@ grew up with — often with every sprite and sound generated in code.
 
 ---
 
-🪙 Insert coin to continue → [**Insert Coin**](https://github.com/Madmartigan1/insert-coin), my controller-driven retro game launcher.
+🪙 Insert coin to continue → [**Insert Coin**](https://github.com/Madmartigan1/insert-coin), controller-driven retro game launcher.
