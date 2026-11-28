@@ -1,6 +1,3 @@
-Cybersecurity specialist (CISSP · CEH) with 17+ years in hacking and defense, University of Miami
-engineering grad, retro gamer and 80s cinema fan.
-
 I build tools that are honest about what they do, and games that sound and look like the ones I
 grew up with — often with every sprite and sound generated in code.
 
